@@ -1,0 +1,13 @@
+{
+  "package": "Adobe InDesign 2026",
+  "version": "v3.4.6",
+  "buildId": "44e056f0",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
