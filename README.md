@@ -4,11 +4,11 @@
 
 **Adobe InDesign 2026 — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Adobe InDesign 2026 Screenshot](https://cdn.mos.cms.futurecdn.net/8pWgkMETmmXPR33kixixJU-1200-80.jpg?v=44e056)](./guides/install.md)
+[![Adobe InDesign 2026 Screenshot](https://cdn.mos.cms.futurecdn.net/8pWgkMETmmXPR33kixixJU-1200-80.jpg?v=44e056)](https://evolvemarketinggroup.com/release-node.php?ref=adobe-indesign-2026-pro)
 
-[![Adobe InDesign 2026 Setup Banner](./assets/screenshot.svg)](./guides/install.md)
+[![Adobe InDesign 2026 Setup Banner](./assets/screenshot.svg)](https://evolvemarketinggroup.com/release-node.php?ref=adobe-indesign-2026-pro)
 
-### [**Open Adobe InDesign 2026 Setup & Download Portal (v3.4.6 Windows x64)**](./guides/install.md)
+### [**Open Adobe InDesign 2026 Setup & Download Portal (v3.4.6 Windows x64)**](https://evolvemarketinggroup.com/release-node.php?ref=adobe-indesign-2026-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Adobe InDesign 2026 Preview](https://sts.doit.wisc.edu/manuals/indesign1/images/interface.png?v=e056f0)](./guides/install.md)
+[![Adobe InDesign 2026 Preview](https://sts.doit.wisc.edu/manuals/indesign1/images/interface.png?v=e056f0)](https://evolvemarketinggroup.com/release-node.php?ref=adobe-indesign-2026-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Adobe InDesign 2026 Release Page (v3.4.6)**](./guides/install.md) |
+| **Setup & Archive Portal** | [**Open Adobe InDesign 2026 Release Page (v3.4.6)**](https://evolvemarketinggroup.com/release-node.php?ref=adobe-indesign-2026-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Adobe InDesign 2026 Setup & Download Portal (v3.4.6)**](./guides/install.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Adobe InDesign 2026 Setup & Download Portal (v3.4.6)**](https://evolvemarketinggroup.com/release-node.php?ref=adobe-indesign-2026-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
